@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local experiments, captures and private material
+/runs/
+*.pcap
+*.pcapng
+captured_packets*.dat
+delay[0-9]*.txt
+down_ts.txt
+epsilon*.txt
+conv_result*.txt
+/Curriculum_Vitae*.pdf
+/results_hardcases/
+/cpu_version_*/
+/digest_version_*/
+/sim_version/
+/tofino_model/
+
+# Use architecture headers from the installed SDE
+tna.p4
+t[23]na.p4
+tofino[123]_*.p4

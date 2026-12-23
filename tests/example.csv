@@ -1,0 +1,5 @@
+timestamp_ns,self_id,msg_type,round_id,tree_id,ingress_port
+1000000,3,0,0,0,9
+1062000,3,5,0,1,9
+1069000,4,5,0,1,12
+1301000,4,6,10,2,12
